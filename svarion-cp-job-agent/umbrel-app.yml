@@ -1,0 +1,44 @@
+manifestVersion: 1
+id: svarion-cp-job-agent
+name: CP Job Agent
+tagline: Offerte di lavoro per Categorie Protette (L.68/99), ogni giorno
+icon: https://raw.githubusercontent.com/svarion1/umbrel-app-store/main/assets/icon.svg
+category: productivity
+version: "1.0.0"
+port: 3868
+description: >-
+  CP Job Agent cerca ogni giorno offerte di lavoro riservate alle categorie protette
+  (Legge 68/99) sui principali portali italiani e le trasforma in schede ordinate per
+  compatibilità con il tuo profilo.
+
+
+  - Profilo guidato: località, ruoli, Art. 1 o Art. 18, accomodamenti, parole chiave ed esclusioni
+
+  - Ricerca automatica giornaliera con Tavily e analisi AI (Gemini o Groq, piani gratuiti)
+
+  - Verifica che il riferimento alla L.68/99 compaia davvero nel testo dell'annuncio
+
+  - Tracker candidature: Salvate, Inviate, Contattato, Archiviate
+
+  - Bozza di email di candidatura generata dall'AI, senza dati sanitari
+
+
+  I dati restano sul tuo Umbrel (SQLite). Dopo l'installazione apri Impostazioni
+  e inserisci le chiavi gratuite di Tavily e Google AI Studio.
+developer: svarion1
+website: https://github.com/svarion1/umbrel-app-store
+submitter: svarion1
+submission: https://github.com/svarion1/umbrel-app-store
+repo: https://github.com/svarion1/umbrel-app-store
+support: https://github.com/svarion1/umbrel-app-store/issues
+gallery:
+  - https://raw.githubusercontent.com/svarion1/umbrel-app-store/main/assets/1.jpg
+  - https://raw.githubusercontent.com/svarion1/umbrel-app-store/main/assets/2.jpg
+  - https://raw.githubusercontent.com/svarion1/umbrel-app-store/main/assets/3.jpg
+releaseNotes: >-
+  Prima versione: ricerca giornaliera automatica, database SQLite locale,
+  pagina Impostazioni per chiavi API e orario.
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
