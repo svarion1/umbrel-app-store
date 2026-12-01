@@ -1,0 +1,37 @@
+manifestVersion: 1
+id: svarion-invoicerr
+name: Invoicerr
+tagline: Fatture e fattura elettronica SdI per freelance
+icon: https://raw.githubusercontent.com/svarion1/umbrel-app-store/main/assets/invoicerr-icon.svg
+category: finance
+version: "2.0.0-alpha.6"
+port: 3869
+description: >-
+  Invoicerr è un gestionale open source per preventivi, fatture e fattura
+  elettronica, pensato per freelance e piccole attività.
+
+
+  - Clienti, preventivi, fatture, note di credito e spese
+
+  - Fattura elettronica FatturaPA con invio allo SdI (web service o PEC)
+
+  - Archivio legale dei documenti emessi
+
+  - Portale cliente e invio email
+
+
+  Versione alpha: usala per test prima di passare alla produzione.
+  Dopo l'installazione crea il primo account, che sarà l'amministratore.
+developer: Invoicerr
+website: https://invoicerr.app
+submitter: svarion1
+submission: https://github.com/svarion1/umbrel-app-store
+repo: https://github.com/invoicerr-app/invoicerr
+support: https://github.com/invoicerr-app/invoicerr/issues
+gallery: []
+releaseNotes: >-
+  Prima versione nello store: Invoicerr 2.0.0-alpha.6.
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
